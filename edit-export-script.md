@@ -1,4 +1,4 @@
-# Edit a funscript
+# Edit and export a funscript in Peakron Studio
 
 Open a generated or imported funscript in Studio. Adjust its nodes, timing or range while previewing the video, then save or export the version you want.
 

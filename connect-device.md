@@ -1,6 +1,6 @@
-# Connect a device
+# Connect a device to the Peakron funscript player
 
-Set up The Handy, Lovense, OSR / TCode, OSSM or another supported device to follow a funscript in sync with video. Available connections and axes depend on the device and its firmware.
+Set up The Handy, Keon, Lovense, OSR / TCode, OSSM or another supported device to follow a funscript in sync with video. Available connections and axes depend on the device and its firmware.
 
 > **Before you start:** have the device's connection key, port or service address ready.
 
@@ -17,6 +17,7 @@ Set up The Handy, Lovense, OSR / TCode, OSSM or another supported device to foll
 | Device | What you need |
 |---|---|
 | The Handy | Connection key |
+| Keon / Keon 2 | Wi-Fi and your connection key from FeelConnect |
 | Autoblow Ultra / VacuGlide 2 | Device token |
 | Lovense | Lovense Remote. Choose Mobile QR or PC Remote. |
 | OSR / TCode | USB / Serial, Local network or Bluetooth, with settings that match the firmware |

@@ -1,18 +1,20 @@
-# Peakron guides
+# Peakron guides · Generate, edit and play funscripts
 
-Learn how to generate, edit and play funscripts in Peakron. If you're new, follow the first five guides in order.
+[Peakron](https://github.com/Peakron/peakron) is an AI funscript generator, editor and player for 2D and VR videos. Choose a guide based on what you have open.
 
-The [tutorials on peakron.net](https://peakron.net/tutorials) are always the most up to date, and they include videos and more languages.
+**[Download for Windows, macOS or Linux](https://peakron.net/downloads?utm_source=github&utm_medium=referral&utm_campaign=peakron_desktop&utm_content=guides)** · [Video tutorials and translations](https://peakron.net/tutorials) · [FAQ](faq.md)
 
 ## Start here
 
-1. [Generate a funscript from video](generate-first-script.md)
-2. [Play a funscript in sync with video](play-video-with-script.md)
-3. [Edit a funscript](edit-export-script.md)
-4. [Link existing scripts to your videos](match-manage-scripts.md)
-5. [Connect a device](connect-device.md)
-
-Have a quick question? See the [FAQ](faq.md).
+| I want to… | Guide |
+| --- | --- |
+| Turn a 2D or VR video into a script | [Generate your first funscript](generate-first-script.md) |
+| Decide whether to upload my video | [Local vs. Cloud processing](generate-first-script.md#output-and-processing) |
+| Open an existing `.funscript` file | [Match a script to its video](match-manage-scripts.md) |
+| Add motion axes and keep my stroke track | [Add multi-axis motion](generate-first-script.md#add-axes-to-an-existing-script) |
+| Fix fast strokes or adjust the range | [Use the funscript editor](edit-export-script.md) |
+| Correct a delay between the video and motion | [Calibrate the funscript player](play-video-with-script.md#4-fix-the-sync-offset) |
+| Play scripts on compatible hardware | [Connect The Handy, Keon, Lovense, TCode and other devices](connect-device.md) |
 
 ## All guides
 

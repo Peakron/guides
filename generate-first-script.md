@@ -1,10 +1,10 @@
-# Generate a funscript from video
+# Generate a funscript from a 2D or VR video with Peakron
 
-Import a standard or VR video, choose Local or Cloud processing, then generate a funscript and check it beside the video.
+Use Peakron’s AI funscript generator to create a single stroke track or a 6-axis script. Choose Local or Cloud processing, then check the motion beside the video. Generation requires sign-in, internet access and [credits](https://peakron.net/plans).
 
 **On this page:** [Import](#1-add-a-video-to-library) · [Settings](#3-choose-generation-settings) · [Models](#4-prepare-local-models) · [Generate](#5-start-generation) · [Check the result](#7-check-the-result) · [Regenerate](#regenerate-a-script) · [Add axes](#add-axes-to-an-existing-script) · [Batch](#generate-scripts-in-a-batch) · [Troubleshooting](#troubleshooting)
 
-> **Before you start:** [Download Peakron](https://peakron.net/downloads) and choose a video that opens on your computer. Already have a `.funscript`? [Import and link it](match-manage-scripts.md) instead.
+> **Before you start:** [Download Peakron](https://peakron.net/downloads?utm_source=github&utm_medium=referral&utm_campaign=peakron_desktop&utm_content=generator) and choose a video that opens on your computer. Already have a `.funscript`? [Import and link it](match-manage-scripts.md) instead.
 
 ## 1. Add a video to Library
 

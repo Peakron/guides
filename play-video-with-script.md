@@ -1,6 +1,6 @@
-# Play a funscript in sync with video
+# Sync video and motion in the Peakron funscript player
 
-Open a video with its linked funscript, check the motion curve beside the footage and correct the timing if it's off. You can do all of this before connecting a device.
+Open a video and its linked script in Peakron’s funscript player. Compare the motion curve with the footage and correct the timing if it's off. You can do all of this before connecting a device.
 
 > **Before you start:** open a Library video that has a script. If it doesn't have one, [generate a script](generate-first-script.md) or [link an existing funscript](match-manage-scripts.md).
 

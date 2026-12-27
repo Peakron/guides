@@ -1,6 +1,14 @@
-# Frequently asked questions
+# Peakron FAQ · Funscript generation, editing and playback
 
 ## Getting started
+
+### Can I try Peakron without a device?
+
+Yes. [Download Peakron](https://peakron.net/downloads?utm_source=github&utm_medium=referral&utm_campaign=peakron_desktop&utm_content=faq), open a video and [link an existing script](match-manage-scripts.md) or [generate one](generate-first-script.md). Choose **Play with script** to preview the motion curve alongside the video. You can connect hardware later.
+
+### Is there a free plan?
+
+Yes. Peakron offers a free plan with credits. Generation requires an internet connection, a signed-in account and credits. You must be 18 or older to create an account. [See current plans and limits](https://peakron.net/plans).
 
 ### What is a funscript file?
 
@@ -60,7 +68,7 @@ Use Library to organize videos and scripts with collections, tags and favorites.
 
 ### Which devices can I use?
 
-The Handy, Autoblow Ultra, VacuGlide 2, Lovense, OSR / TCode and OSSM. Other compatible devices can connect through Bluetooth or Buttplug / Intiface. Available axes depend on the device, firmware and connection. [Connect a device](connect-device.md).
+The Handy, Keon, Keon 2, Autoblow Ultra, VacuGlide 2, Lovense, OSR / TCode and OSSM. Other compatible devices can connect through Bluetooth or Buttplug / Intiface. Available axes depend on the device, firmware and connection. [Connect a device](connect-device.md).
 
 ### Can I control my device from the website?
 
