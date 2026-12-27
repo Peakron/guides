@@ -9,9 +9,12 @@
 | I want to… | Guide |
 | --- | --- |
 | Turn a 2D or VR video into a script | [Generate your first funscript](generate-first-script.md) |
-| Decide whether to upload my video | [Local vs. Cloud processing](generate-first-script.md#output-and-processing) |
+| Keep the source video on my computer | [Local AI processing](https://peakron.net/features/local-generation) · [Prepare local models](generate-first-script.md#4-prepare-local-models) |
+| Compare what Local and Cloud send online | [Processing options](generate-first-script.md#output-and-processing) |
+| Correct VR detection before generating | [VR video to funscript](https://peakron.net/features/vr) · [Auto, On or Off](generate-first-script.md#vr) |
 | Open an existing `.funscript` file | [Match a script to its video](match-manage-scripts.md) |
-| Add motion axes and keep my stroke track | [Add multi-axis motion](generate-first-script.md#add-axes-to-an-existing-script) |
+| Keep my stroke and add five more axes | [How six axes work](https://peakron.net/features/multi-axis) · [Add multi-axis motion](generate-first-script.md#add-axes-to-an-existing-script) |
+| Generate scripts for several videos | [Batch generation](generate-first-script.md#generate-scripts-in-a-batch) |
 | Fix fast strokes or adjust the range | [Use the funscript editor](edit-export-script.md) |
 | Correct a delay between the video and motion | [Calibrate the funscript player](play-video-with-script.md#4-fix-the-sync-offset) |
 | Play scripts on compatible hardware | [Connect The Handy, Keon, Lovense, TCode and other devices](connect-device.md) |
