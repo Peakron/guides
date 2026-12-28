@@ -17,7 +17,15 @@ Learn how [Peakron](https://github.com/Peakron/peakron) uses AI to automatically
 | Generate scripts for several videos | [Batch generation](generate-first-script.md#generate-scripts-in-a-batch) |
 | Fix fast strokes or adjust the range | [Use the funscript editor](edit-export-script.md) |
 | Correct a delay between the video and motion | [Calibrate the funscript player](play-video-with-script.md#4-fix-the-sync-offset) |
+| Set up an OSR2 or SR6 controller | [Check TCode connections and axis mappings](connect-device.md#osr2-and-sr6-setup-with-tcode) |
 | Play scripts on compatible hardware | [Connect The Handy, Keon, Lovense, TCode and other devices](connect-device.md) |
+
+## Common questions
+
+- [How do I generate a 6-axis funscript from a video?](faq.md#how-do-i-generate-a-6-axis-funscript-from-a-video)
+- [Can I add five axes to a single-axis funscript and keep the original stroke?](faq.md#can-i-add-motion-axes-without-replacing-the-original-stroke)
+- [How do I edit an existing funscript and sync it with a video?](faq.md#how-do-i-edit-an-existing-funscript-and-sync-it-with-a-video)
+- [How do I generate a funscript for The Handy?](faq.md#how-do-i-generate-a-funscript-for-the-handy)
 
 ## All guides
 
