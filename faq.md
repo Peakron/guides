@@ -26,15 +26,23 @@ No. Generate scripts in the Peakron desktop app. The website provides downloads,
 
 ### Can Peakron automatically generate a funscript from a video?
 
-Yes. [Import a 2D or VR video](generate-first-script.md), click **Generate** and choose **Single-axis** or **Multi-axis**. Select **Local** or **Cloud** and start generation. Peakron creates the motion curves for you. You can then [edit the timing and range](edit-export-script.md) or [preview the script with the video](play-video-with-script.md).
+Yes. [Import a 2D or VR video](generate-first-script.md) and click **Generate**. Choose **Single-axis** for the main stroke or **Multi-axis** for six tracks. Select **Local** or **Cloud** and start generation. Peakron’s AI funscript generator analyzes movement in the video and creates editable motion curves. When the task finishes, [preview the script with the video](play-video-with-script.md) or [edit the timing and range](edit-export-script.md).
 
 ### What makes Peakron's video-to-funscript generation different?
 
 Peakron uses models trained in-house instead of relying on traditional optical-flow and motion-tracking methods. We annotate our own training data, with particular attention to occluded scenes and subtle movements. The models use the context of the video to infer script actions, including when movement is subtle or obscured.
 
+### What is the difference between Local and Cloud funscript generation?
+
+**Local** analyzes video on a supported computer. It sends extracted features online for the primary stroke and processes the other axes locally. **Cloud** uploads a silent copy of the video and processes all requested axes online. Both modes require sign-in, credits and an internet connection. [Compare output and processing options](generate-first-script.md#output-and-processing).
+
 ### Can I generate a funscript without uploading my video?
 
-Yes. On an eligible computer, choose [Local AI processing](https://peakron.net/features/local-generation). Local models analyze the video on your computer. Peakron sends extracted features online to generate the main stroke and analyzes the additional axes locally. You still need to sign in, connect to the internet and use credits. [Prepare local models](generate-first-script.md#4-prepare-local-models).
+Yes. On an eligible computer, choose [Local AI processing](https://peakron.net/features/local-generation). The video file stays on your computer. Analysis data still goes online, so you need an internet connection. [Prepare local models](generate-first-script.md#4-prepare-local-models).
+
+### How do I generate a 6-axis funscript from a video?
+
+Open the video in **Library**, click **Generate** and set **Output** to **Multi-axis**. Choose [Local or Cloud processing](generate-first-script.md#output-and-processing), then click **Generate stroke + multi-axis**. The stroke can finish first. Check [Tasks](generate-first-script.md#6-track-progress) for the other five axes before you preview all six tracks.
 
 ### What are the six axes in a multi-axis funscript?
 
@@ -42,11 +50,11 @@ Peakron uses stroke (L0), surge (L1), sway (L2), twist (R0), roll (R1) and pitch
 
 ### Can I add motion axes without replacing the original stroke?
 
-Yes. Choose **Add multi-axis** for a scripted video. You can limit the analysis to a selected time range and keep the existing stroke curve. [See how](generate-first-script.md#add-axes-to-an-existing-script).
+Yes. To turn a single-axis funscript into a multi-axis script, save your edits and check that the enabled stroke track (L0) contains at least one second of motion. Open **Generation options → Add multi-axis**, choose the stroke version and confirm **Stroke and manual tracks kept**. This [local workflow](generate-first-script.md#add-axes-to-an-existing-script) can analyze the whole video or a selected passage.
 
 ### How do I generate a funscript from a VR video?
 
-Import the video and select **Generate**. Leave **VR** on **Auto** or switch it to **On** if Peakron reads the clip as 2D. Select single-axis or multi-axis output separately. You can review the result on desktop. [See the VR guide](https://peakron.net/features/vr).
+Peakron can use AI to generate funscripts from VR videos. Click **Generate** and leave **VR** on **Auto**. If the video is detected as 2D, choose **On**. Choose **Off** if a 2D video is mistaken for VR. The [VR setting](generate-first-script.md#vr) controls how Peakron reads the video. Choose **Single-axis** or **Multi-axis** separately. [See the VR guide](https://peakron.net/features/vr).
 
 ### Can I generate funscripts for a folder of videos?
 
@@ -63,6 +71,13 @@ Yes, for supported pages. Use Browser to choose the video and where to save it. 
 ### Does Gentle slow the video down?
 
 No. Gentle shortens strokes and keeps their timing. Use **Speed limit** to cap how quickly script positions change.
+
+### How do I edit an existing funscript and sync it with a video?
+
+[Link the script to its video](match-manage-scripts.md), open **Play with script** and check the start, middle and end.
+
+- If the delay is **the same throughout**, [calibrate the playback offset](play-video-with-script.md#4-fix-the-sync-offset). For example, if motion is consistently 100 ms late, try −100 ms. This leaves the saved node times unchanged.
+- If **only one passage is off**, select its nodes in Studio and use **Phase Shift** to move them earlier or later. [Preview your edits](edit-export-script.md#choose-an-editing-task) before saving.
 
 ### Can I fix one part without generating again?
 
@@ -89,6 +104,14 @@ Use Library to organize videos and scripts with collections, tags and favorites.
 ### Which devices can I use?
 
 The Handy, Keon, Keon 2, Autoblow Ultra, VacuGlide 2, Lovense, OSR / TCode and OSSM. Other compatible devices can connect through Bluetooth or Buttplug / Intiface. Available axes depend on the device, firmware and connection. [Connect a device](connect-device.md).
+
+### How do I generate a funscript for The Handy?
+
+For stroke playback, choose **Single-axis** and click **Generate stroke**. Check the timing with **Play with script**. In **Devices → Add device**, select **The Handy** and enter your connection key. [Check the output settings](connect-device.md#3-check-the-output-settings), then select the saved device in the player and [enable device output](play-video-with-script.md#5-turn-on-device-output). Keep your connection key private.
+
+### Can an OSR2 or SR6 play every axis in a funscript?
+
+The model name alone cannot tell you which axes will move. For a controller running TCode, compare the firmware’s supported axes and connection settings with [OSR2 and SR6 setup](connect-device.md#osr2-and-sr6-setup-with-tcode). Check **Settings → Output** for the saved device. A six-track script can contain more axes than the hardware can play.
 
 ### How do I fix a delay between The Handy and the video?
 
