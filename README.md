@@ -1,6 +1,6 @@
 # Peakron guides · Generate, edit and play funscripts
 
-Learn how to automatically generate funscripts from 2D and VR videos with [Peakron](https://github.com/Peakron/peakron). Follow the guides to edit a generated or imported script and sync playback with a compatible device.
+Learn how [Peakron](https://github.com/Peakron/peakron) uses AI to automatically generate funscripts from 2D and VR videos. Choose single-axis or 6-axis motion, edit a generated or imported script and sync playback with a compatible device.
 
 **[Download for Windows, macOS or Linux](https://peakron.net/downloads?utm_source=github&utm_medium=referral&utm_campaign=peakron_desktop&utm_content=guides)** · [Video tutorials and translations](https://peakron.net/tutorials) · [FAQ](faq.md)
 
