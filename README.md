@@ -1,6 +1,6 @@
 # Peakron guides · Generate, edit and play funscripts
 
-Learn how to use [Peakron](https://github.com/Peakron/peakron) with 2D and VR videos. Start with a script you already have, generate one from video or set up synchronized device playback.
+Learn how to automatically generate funscripts from 2D and VR videos with [Peakron](https://github.com/Peakron/peakron). Follow the guides to edit a generated or imported script and sync playback with a compatible device.
 
 **[Download for Windows, macOS or Linux](https://peakron.net/downloads?utm_source=github&utm_medium=referral&utm_campaign=peakron_desktop&utm_content=guides)** · [Video tutorials and translations](https://peakron.net/tutorials) · [FAQ](faq.md)
 
@@ -8,8 +8,8 @@ Learn how to use [Peakron](https://github.com/Peakron/peakron) with 2D and VR vi
 
 | I want to… | Guide |
 | --- | --- |
+| Generate a funscript automatically from a video | [Generate your first funscript](generate-first-script.md) |
 | Open an existing `.funscript` file | [Match a script to its video](match-manage-scripts.md) |
-| Turn a 2D or VR video into a script | [Generate your first funscript](generate-first-script.md) |
 | Keep the source video on my computer | [Local processing](https://peakron.net/features/local-generation) · [Prepare local models](generate-first-script.md#4-prepare-local-models) |
 | Compare what Local and Cloud send online | [Processing options](generate-first-script.md#output-and-processing) |
 | Correct VR detection before generating | [VR video to funscript](https://peakron.net/features/vr) · [Auto, On or Off](generate-first-script.md#vr) |

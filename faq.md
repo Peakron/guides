@@ -24,6 +24,10 @@ No. Generate scripts in the Peakron desktop app. The website provides downloads,
 
 ## Script generation
 
+### Can Peakron automatically generate a funscript from a video?
+
+Yes. [Import a 2D or VR video](generate-first-script.md), click **Generate** and choose **Single-axis** or **Multi-axis**. Select **Local** or **Cloud** and start generation. Peakron creates the motion curves for you. You can then [edit the timing and range](edit-export-script.md) or [preview the script with the video](play-video-with-script.md).
+
 ### What makes Peakron's video-to-funscript generation different?
 
 Peakron uses models trained in-house instead of relying on traditional optical-flow and motion-tracking methods. We annotate our own training data, with particular attention to occluded scenes and subtle movements. The models use the context of the video to infer script actions, including when movement is subtle or obscured.
